@@ -1,122 +1,170 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vincent Wang — Computer Science student at RPI interested in software engineering and AI.">
     <title>Vincent Wang</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
     <nav class="nav">
-        <a href="#about">About Me</a>
-        <a href="#current">Current Work</a>
-        <a href="#projects">Projects</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
+        <a href="#top" class="nav-name">Vincent Wang</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
 
-    <div class="hero">
-        <h1> Hi, I'm Vincent Wang </h1>
-        <p>Computer Science student at RPI interested in software engineering and AI.</p>
-        <p>Currently seeking software engineering and AI internship opportunities.</p>
-    </div>
-
-    <!-- About -->
-    <div class="subsection" id="about">
-        <h1> About</h1>
-        <p> I'm a Computer Science student at Rensselaer Polytechnic Institute (RPI), Class of 2028, based in New York City. I'm interested in software engineering and artificial intelligence, and I enjoy building projects that turn ideas into practical applications. Through my projects, I've gained experience working with full-stack development, databases, and AI technologies. I'm always looking to learn new technologies, improve my skills, and take on new challenges. </p>
-    </div>
-
-    <!-- Currently Working On -->
-    <div class="subsection" id="current">
-        <h1> Heres what I'm currently working on</h1>
-         <div class="project-container">
-            <div class="project-card">
-                <h2>
-                    RenSeller
-                </h2>
-
-                <!-- Descriptions
-
-                Technologies -->
-
-                <a href="https://github.com/SathR12/RenSeller" target="_blank">
-                    View Project
-                </a>
+    <main id="top">
+        <!-- Hero -->
+        <header class="hero">
+            <p class="eyebrow">Computer Science @ RPI</p>
+            <h1>Hi, I'm Vincent Wang</h1>
+            <p class="tagline">I build full-stack web apps and work on AI. Currently seeking software engineering and AI internship opportunities.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">See my work</a>
+                <a href="VincentWang_Resume.pdf" target="_blank" rel="noopener" class="btn">Resume</a>
             </div>
-        </div>    
-    </div>
+        </header>
 
-    <!-- Projects -->
-    <!-- Could add images as well -->
-    <div class="subsection" id="projects">
-        <h1> Some of my work</h1>
+        <!-- About -->
+        <section class="section" id="about">
+            <h2 class="section-title">About</h2>
+            <p class="about-text">
+                I'm a Computer Science student (AI track) at Rensselaer Polytechnic Institute, graduating in December 2027,
+                and I'm from New York City. I'm interested in software engineering and artificial intelligence, and I enjoy
+                building projects that turn ideas into practical applications. Through my projects I've gained experience
+                with full-stack development, databases, and AI technologies, and I'm always looking to learn new
+                technologies and take on new challenges.
+            </p>
+        </section>
 
-        <div class="project-container">
-            <div class="project-card">
-                <h2>
-                    FlashLearn
-                </h2>
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3>Undergraduate Researcher</h3>
+                        <span class="date">Sep 2026 – Present</span>
+                    </div>
+                    <p class="org">Rensselaer Polytechnic Institute · Troy, NY</p>
+                    <p>Working on a GenAI-enabled communication simulation with an interdisciplinary research team, developing and refining a web-accessible research prototype.</p>
+                </article>
 
-                <!-- Descriptions
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3>AI Fellow</h3>
+                        <span class="date">Sep 2026 – Present</span>
+                    </div>
+                    <p class="org">Handshake AI Fellowship · Remote</p>
+                    <p>Evaluating and comparing large language model outputs for accuracy, relevance, and clarity, and providing structured feedback to improve generative AI systems.</p>
+                </article>
 
-                Technologies -->
+                <article class="timeline-item">
+                    <div class="timeline-head">
+                        <h3>Contributor</h3>
+                        <span class="date">Aug 2025 – Present</span>
+                    </div>
+                    <p class="org">Rensselaer Center for Open Source (RCOS)</p>
+                    <p>Contributing to collaborative, student-led open-source projects, including frontend work on RPI GPT.</p>
+                </article>
+            </div>
+        </section>
 
-                <a href="https://github.com/flashlearn017/FlashLearn" target="_blank">
-                    View Project
-                </a>
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <h2 class="section-title">Projects</h2>
+
+            <h3 class="subheading">Currently working on</h3>
+            <div class="project-grid">
+                <article class="project-card featured">
+                    <span class="badge">In progress</span>
+                    <h3>RenSeller</h3>
+                    <p>A campus marketplace where verified RPI students buy and sell textbooks, electronics, dorm supplies, and more — with listings, buyer/seller messaging, and moderation tools.</p>
+                    <ul class="tags">
+                        <li>TypeScript</li><li>React</li><li>Python</li><li>Supabase</li><li>PostgreSQL</li><li>Docker</li>
+                    </ul>
+                    <a href="https://github.com/wangv69/RenSeller" target="_blank" rel="noopener" class="card-link">View on GitHub →</a>
+                </article>
             </div>
 
-            <div class="project-card">
-                <h2>
-                    SongFinder
-                </h2>
+            <h3 class="subheading">Previous work</h3>
+            <div class="project-grid">
+                <article class="project-card">
+                    <h3>FlashLearn</h3>
+                    <p>A full-stack study platform for creating flashcard decks and tests. Cards are ordered by difficulty so the hardest material comes first, and a profile page tracks test scores over time.</p>
+                    <ul class="tags">
+                        <li>React</li><li>TypeScript</li><li>Supabase</li><li>Tailwind CSS</li>
+                    </ul>
+                    <a href="https://github.com/flashlearn017/FlashLearn" target="_blank" rel="noopener" class="card-link">View on GitHub →</a>
+                </article>
 
-                <!-- Descriptions
+                <article class="project-card">
+                    <h3>SongFinder</h3>
+                    <p>A reverse lyrics search — type the lyrics you remember and find the song. A Python backend queries the Genius API and returns matching tracks.</p>
+                    <ul class="tags">
+                        <li>React</li><li>Python</li><li>Genius API</li>
+                    </ul>
+                    <a href="https://github.com/wangv69/SongFinder" target="_blank" rel="noopener" class="card-link">View on GitHub →</a>
+                </article>
 
-                Technologies -->
-
-                <a href="https://github.com/wangv69/SongFinder" target="_blank">
-                    View Project
-                </a>
+                <article class="project-card">
+                    <h3>Amial</h3>
+                    <p>A platform where users can post activities and find others to join them.</p>
+                    <ul class="tags">
+                        <li>Next.js</li><li>TypeScript</li><li>Node.js</li>
+                    </ul>
+                    <a href="https://github.com/Amial-net/Amial" target="_blank" rel="noopener" class="card-link">View on GitHub →</a>
+                </article>
             </div>
+        </section>
 
-            <div class="project-card">
-                <h2>
-                    Amial
-                </h2>
-
-                <!-- Descriptions
-
-                Technologies -->
-
-                <a href="https://github.com/Amial-net/Amial" target="_blank">
-                    View Project
-                </a>
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Languages</h3>
+                    <ul class="tags">
+                        <li>Python</li><li>Java</li><li>C++</li><li>JavaScript</li><li>TypeScript</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Frameworks</h3>
+                    <ul class="tags">
+                        <li>React</li><li>Node.js</li><li>Vite</li><li>Tailwind CSS</li><li>Flask</li><li>FastAPI</li>
+                    </ul>
+                </div>
+                <div class="skill-group">
+                    <h3>Tools &amp; Data</h3>
+                    <ul class="tags">
+                        <li>Git</li><li>GitHub</li><li>Supabase</li><li>PostgreSQL</li><li>Docker</li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- Resume -->
-    <div class="subsection" id="resume">
-        <h1>Resume</h1>
+        <!-- Contact -->
+        <section class="section" id="contact">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-text">I'm open to internships, collaborations, and conversations about software and AI. Feel free to reach out.</p>
+            <div class="contact-links">
+                <a href="mailto:wangv0690@gmail.com" class="btn btn-primary">Email me</a>
+                <a href="https://www.linkedin.com/in/vincent-wang-498967280/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+                <a href="https://github.com/wangv69" target="_blank" rel="noopener" class="btn">GitHub</a>
+                <a href="VincentWang_Resume.pdf" target="_blank" rel="noopener" class="btn">Resume</a>
+            </div>
+        </section>
+    </main>
 
-        <a href="VincentWang_Resume.pdf" target="_blank">
-            View Resume
-        </a>
-
-    </div>
-
-    <!-- Contact -->
-    <div class="subsection" id="contact">
-        <h1>Contact</h1>
-
-        <a href="https://github.com/wangv69">GitHub</a>
-        <a href="https://www.linkedin.com/in/vincent-wang-498967280/">
-            LinkedIn
-        </a>
-        <a href="mailto:wangv0690@gmail.com">
-            Email
-        </a>
-    </div>
+    <footer class="footer">
+        <p>© 2026 Vincent Wang</p>
+    </footer>
 </body>
 </html>
